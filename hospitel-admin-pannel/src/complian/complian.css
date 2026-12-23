@@ -1,0 +1,155 @@
+.complian {
+  min-height: 100vh;
+  background: #f4f6f9;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.complian-container {
+  padding: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.complian-container h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 26px;
+  font-weight: 600;
+  color: #222;
+}
+
+/* TABLE */
+.complian-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+}
+
+.complian-table thead {
+  background: #111827;
+  color: white;
+}
+
+.complian-table th,
+.complian-table td {
+  padding: 16px;
+  text-align: center;
+}
+
+.complian-table tbody tr {
+  border-bottom: 1px solid #eee;
+}
+
+.complian-table tbody tr:hover {
+  background: #f9fafb;
+  transition: 0.3s;
+}
+
+/* STATUS BADGES */
+.status-badge {
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.status-badge.pending {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.status-badge.accepted {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.status-badge.rejected {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+/* BUTTONS */
+button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  margin: 4px;
+  transition: 0.2s;
+}
+
+.accept-btn {
+  background: #16a34a;
+  color: white;
+}
+
+.accept-btn:hover {
+  background: #15803d;
+}
+
+.reject-btn {
+  background: #dc2626;
+  color: white;
+}
+
+.reject-btn:hover {
+  background: #b91c1c;
+}
+
+.open-btn {
+  background: #2563eb;
+  color: white;
+}
+
+.open-btn:hover {
+  background: #1d4ed8;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+  .complian-table thead {
+    display: none;
+  }
+
+
+  .complian-table,
+  .complian-table tbody,
+  .complian-table tr,
+  .complian-table td {
+    display: block;
+    width: 100%;
+   
+  }
+
+  .complian-table tr {
+    margin-bottom: 20px;
+    background: white;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.05);
+  }
+
+  .complian-table td {
+    text-align: left;
+    padding: 10px 0;
+    border: none;
+  }
+
+  .complian-table td::before {
+    content: attr(data-label);
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+    color: #444;
+  }
+
+  .accept-btn,
+  .reject-btn,
+  .open-btn {
+    width: 100%;
+  }
+}

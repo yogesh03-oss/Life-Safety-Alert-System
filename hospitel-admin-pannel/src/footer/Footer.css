@@ -1,0 +1,30 @@
+.footer{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 60px;
+    background-color: #333;
+    color: #fff;
+}
+
+.footer-left{
+    margin-left: 20px;
+}
+
+.footer-right{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-right: 20px;
+}
+
+@media (max-width: 768px) {
+    .footer {
+        display: flex;
+        text-align: center;
+        gap: 15px;
+    }
+    .footer-right p{
+        display: none;
+    }
+}

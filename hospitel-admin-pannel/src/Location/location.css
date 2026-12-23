@@ -1,0 +1,82 @@
+.location-page {
+  min-height: 100vh;
+  background: #f4f6f9;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.location-container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 30px 20px;
+  margin-top: 120px;
+  margin-bottom: 150px;
+}
+
+.location-container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 24px;
+  font-weight: 600;
+  color: #222;
+}
+
+/* CARD */
+.location-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.location-info {
+  flex: 1;
+  min-width: 250px;
+  padding: 30px 30px 30px;
+  
+}
+
+.location-info p {
+  margin-bottom: 10px;
+  font-size: 18px;
+  color: #333;
+}
+.location-info strong {
+  margin-bottom: 10px;
+  font-size: 22px;
+  color: #111827;
+
+}
+
+
+
+/* MAP */
+.map-container {
+  flex: 2;
+  min-height: 400px;
+  border-radius: 10px;
+  border: none;
+  width: 100%;
+}
+
+/* Loading & Error */
+.location-loading,
+.location-error {
+  text-align: center;
+  padding: 40px;
+  font-size: 18px;
+  color: #555;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+  .location-card {
+    flex-direction: column;
+  }
+
+  .map-container {
+    height: 300px;
+  }
+}
